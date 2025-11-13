@@ -8,4 +8,9 @@ class VFormulaTest {
     void Test00(){
      Assertions.assertEquals(0,VFormula.vformula(0,0));
  }
+
+    @Test
+    void Test05(){
+        Assertions.assertEquals(0,VFormula.vformula(0,5));
+    }
 }
