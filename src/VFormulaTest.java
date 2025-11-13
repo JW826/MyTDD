@@ -42,6 +42,10 @@ class VFormulaTest {
     void Test12(){
         Assertions.assertEquals(78.95,VFormula.vformula(1,2),0.01);
     }
+    @Test
+    void Test52(){
+        Assertions.assertEquals(394.784,VFormula.vformula(5,2),0.001);
+    }
 
 
 }
