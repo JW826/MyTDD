@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
 class VFormulaTest {
+
  @Test
     void Test00(){
      Assertions.assertEquals(0,VFormula.vformula(0,0));
@@ -20,5 +21,9 @@ class VFormulaTest {
     @Test
     void Test11(){
         Assertions.assertEquals(19.739,VFormula.vformula(1,1));
+    }
+    @Test
+    void Test23(){
+        Assertions.assertEquals(355.306,VFormula.vformula(2,3),0.001);
     }
 }
