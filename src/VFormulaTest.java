@@ -13,4 +13,8 @@ class VFormulaTest {
     void Test05(){
         Assertions.assertEquals(0,VFormula.vformula(0,5));
     }
+    @Test
+    void Test100(){
+        Assertions.assertEquals(0,VFormula.vformula(10,0));
+    }
 }
