@@ -1,5 +1,11 @@
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 class VFormulaTest {
-
+ @Test
+    void Test00(){
+     Assertions.assertEquals(0,VFormula.vformula(0,0));
+ }
 }
